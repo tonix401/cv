@@ -5,10 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tom Weise – CV</title>
   <meta name="description" content="CV of Tom Weise, dual student of Informatics and web developer.">
+  <meta name="author" content="Tom Weise">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f5fbf'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='white'%3ETW%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <main>
+
+  <nav class="actions" aria-label="CV actions">
+    <a class="btn" href="cv.pdf" download="Tom-Weise-CV.pdf">Download PDF</a>
+    <button class="btn" type="button" id="print" hidden>Print</button>
+  </nav>
 
   <header>
     <h1>Tom Weise</h1>
@@ -26,7 +34,7 @@
     <article>
       <div class="row">
         <h3>Web Developer, dual student</h3>
-        <span class="when">Oct 2024 – present</span>
+        <span class="when"><time datetime="2024-10">Oct 2024</time> – present</span>
       </div>
       <p class="org"><a href="https://www.eschbach.com/">eschbach GmbH</a>, Bad Säckingen, Germany</p>
       <ul>
@@ -40,7 +48,7 @@
     <article>
       <div class="row">
         <h3>Trainer / Instructor</h3>
-        <span class="when">Summer – Autumn 2024</span>
+        <span class="when">Summer – Autumn <time datetime="2024">2024</time></span>
       </div>
       <p class="org"><a href="https://www.waldklettergarten-stuttgart.de/">Waldklettergarten Stuttgart</a>, Stuttgart, Germany · Minijob</p>
       <ul>
@@ -53,7 +61,7 @@
     <article>
       <div class="row">
         <h3>Safety Lookout (Sicherungsposten)</h3>
-        <span class="when">Spring – Summer 2024</span>
+        <span class="when">Spring – Summer <time datetime="2024">2024</time></span>
       </div>
       <p class="org"><a href="https://www.draeger.com/en_neeur/Safety">Dräger Safety AG &amp; Co. KG</a>, Burghausen, Germany · via recruitment agency</p>
       <ul>
@@ -68,7 +76,7 @@
     <article>
       <div class="row">
         <h3>Cashier</h3>
-        <span class="when">Dec 2023 – Jan 2024</span>
+        <span class="when"><time datetime="2023-12">Dec 2023</time> – <time datetime="2024-01">Jan 2024</time></span>
       </div>
       <p class="org"><a href="https://www.edeka.de/maerkte/047771/">Edeka Südwest</a>, Endersbach, Germany · fixed-term, 2.5 months</p>
       <ul>
@@ -79,7 +87,7 @@
     <article>
       <div class="row">
         <h3>Factory Worker</h3>
-        <span class="when">Apr – Oct 2023</span>
+        <span class="when"><time datetime="2023-04">Apr</time> – <time datetime="2023-10">Oct 2023</time></span>
       </div>
       <p class="org"><a href="https://www.verkerks.co.nz/">Verkerks</a>, Christchurch, New Zealand · via recruitment agency</p>
       <ul>
@@ -90,7 +98,7 @@
     <article>
       <div class="row">
         <h3>Nursery Worker</h3>
-        <span class="when">Dec 2022 – Mar 2023</span>
+        <span class="when"><time datetime="2022-12">Dec 2022</time> – <time datetime="2023-03">Mar 2023</time></span>
       </div>
       <p class="org"><a href="https://rainbowpark.co.nz/">Rainbow Park Nurseries Limited</a>, Drury, New Zealand · fixed-term, 3 months</p>
       <ul>
@@ -102,7 +110,7 @@
     <article>
       <div class="row">
         <h3>Trainer</h3>
-        <span class="when">Jul – Nov 2022</span>
+        <span class="when"><time datetime="2022-07">Jul</time> – <time datetime="2022-11">Nov 2022</time></span>
       </div>
       <p class="org">Klettergarten Stuttgart, Stuttgart, Germany</p>
       <ul>
@@ -114,7 +122,7 @@
     <article>
       <div class="row">
         <h3>Covid-19 Test Assistant</h3>
-        <span class="when">Nov 2021 – Jan 2022</span>
+        <span class="when"><time datetime="2021-11">Nov 2021</time> – <time datetime="2022-01">Jan 2022</time></span>
       </div>
       <p class="org">Apotheke Fellbach, Fellbach, Germany</p>
       <ul>
@@ -125,7 +133,7 @@
     <article>
       <div class="row">
         <h3>Newspaper / Flyer Delivery</h3>
-        <span class="when">2021 – Jun 2022</span>
+        <span class="when"><time datetime="2021">2021</time> – <time datetime="2022-06">Jun 2022</time></span>
       </div>
       <p class="org">Makromediendienst</p>
       <ul>
@@ -139,14 +147,14 @@
     <article>
       <div class="row">
         <h3>Informatics (dual study)</h3>
-        <span class="when">Oct 2024 – present</span>
+        <span class="when"><time datetime="2024-10">Oct 2024</time> – present</span>
       </div>
       <p class="org"><a href="https://dhbw-loerrach.de/home">DHBW Lörrach</a>, Germany</p>
     </article>
     <article>
       <div class="row">
         <h3>Abitur</h3>
-        <span class="when">2022</span>
+        <span class="when"><time datetime="2022">2022</time></span>
       </div>
       <p class="org">Staufergymnasium Waiblingen, Germany</p>
     </article>
@@ -198,5 +206,9 @@
   </section>
 
 </main>
+<script>
+  var p = document.getElementById("print");
+  if (p) { p.hidden = false; p.addEventListener("click", function () { window.print(); }); }
+</script>
 </body>
 </html>
