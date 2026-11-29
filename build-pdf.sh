@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
-# Regenerates cv.pdf from index.html with the print styles. Run after every change to the page.
+# Regenerates cv.pdf (English) and cv-de.pdf (German) from the pages with the print styles.
+# Run after every change to index.html or de.html.
 set -euo pipefail
 cd "$(dirname "$0")"
-chromium --headless --no-sandbox --disable-gpu --no-pdf-header-footer \
-  --print-to-pdf=cv.pdf "file://$PWD/index.html"
+for pair in index.html:cv.pdf de.html:cv-de.pdf; do
+  chromium --headless --no-sandbox --disable-gpu --no-pdf-header-footer \
+    --print-to-pdf="${pair#*:}" "file://$PWD/${pair%%:*}"
+done
