@@ -81,13 +81,15 @@ article li { margin: 0.1rem 0; }
 .summary { margin: 0.75rem 0 0; max-width: 62ch; }
 
 .earlier { margin: 0; padding: 0; list-style: none; }
-.earlier li {
+.earlier > li {
   display: grid;
   grid-template-columns: 11.5rem 1fr;
   gap: 0 1rem;
   margin: 0.4rem 0;
   break-inside: avoid;
 }
+.earlier li ul { margin: 0.2rem 0 0; padding-left: 1.1rem; }
+.earlier .stack { margin-top: 0.25rem; }
 .earlier .when { white-space: normal; }
 
 .stack { margin: 0.35rem 0 0; font-size: 0.9rem; color: var(--muted); }
@@ -105,7 +107,7 @@ article li { margin: 0.1rem 0; }
 .skills dd { margin: 0; }
 
 @media (max-width: 520px) {
-  .earlier li { grid-template-columns: 1fr; }
+  .earlier > li { grid-template-columns: 1fr; }
   .skills { grid-template-columns: 1fr; gap: 0; }
   .skills dd { margin-bottom: 0.5rem; }
 }
@@ -118,7 +120,7 @@ article li { margin: 0.1rem 0; }
   article { margin-bottom: 0.65rem; }
   article ul { margin-top: 0.15rem; }
   .plain li { margin: 0.2rem 0; }
-  .earlier li { margin: 0.25rem 0; }
+  .earlier > li { margin: 0.25rem 0; }
   main { max-width: none; padding: 0; }
   .actions { display: none; }
   h1 { font-size: 20pt; }
