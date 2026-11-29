@@ -166,12 +166,24 @@
       <dt>Terminal</dt>
       <dd>Fish, Kitty, zoxide</dd>
       <dt>AI tools</dt>
-      <dd>Claude, GitHub Copilot</dd>
+      <dd>Claude Code, Hermes Agent, GitHub Copilot, Model Context Protocol (MCP)</dd>
       <dt>Editors</dt>
       <dd>Visual Studio, VS Code, SQL Server Management Studio, Kdenlive, Inkscape</dd>
       <dt>Operating systems</dt>
       <dd>NixOS, Arch Linux, Ubuntu Server (homelab), Windows 11</dd>
     </dl>
+  </section>
+
+  <section>
+    <h2>AI &amp; Agent Tooling</h2>
+    <p class="org">Personal projects; self-hosted, in daily use.</p>
+    <ul class="plain">
+      <li><strong>Agent-assisted development:</strong> Claude Code is my main coding tool, configured with global instructions, reusable skills and persistent memory, all versioned in git. Workflow rules include verifying results with external checks rather than trusting an agent's own report.</li>
+      <li><strong>Knowledge base for agents:</strong> an Obsidian vault synced through a self-hosted git server, with local semantic search (QMD, Qwen3-Embedding) and a custom MCP server that makes the notes available to coding agents in other repositories.</li>
+      <li><strong>Self-hosted agent runtime:</strong> Hermes Agent (Nous Research) on a home server, running scheduled jobs (daily scouting and benchmarking of new agent tools and small models, a weekly security news review, a monthly review of the knowledge base against research on agent memory) and reachable through an allowlisted WhatsApp bot.</li>
+      <li><strong>Evaluation:</strong> benchmarked small local models and MCP servers on CPU with a reusable harness, e.g. speech recognition (Moonshine vs. Whisper), vision-language models on UI screenshots, text-to-speech and a prompt-injection classifier, and recorded the measured results.</li>
+      <li><strong>Operations:</strong> agent configuration and state are backed up automatically to a second host; the machines run NixOS, and the setup is documented as notes that agents and I both use.</li>
+    </ul>
   </section>
 
   <section>
